@@ -7,6 +7,10 @@
   <a href="https://caironetworks.com">networking</a>
 </p>
 
+<p align="center">
+  <a href="https://cairolabs.ai/live/"><img src="https://cairolabs.ai/api/live-badge" alt="Cairo Labs factory status, live"></a>
+</p>
+
 ---
 
 Cairo Labs is the engineering side of The Cairo Companies — a two-person shop in the Tampa Bay area building AI systems that do real work, on hardware we own.
