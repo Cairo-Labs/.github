@@ -1,5 +1,5 @@
 <h1 align="center">C A I R O &#9650; L A B S</h1>
-<p align="center"><em>Applied AI engineering. Build logs, not press releases.</em></p>
+<p align="center"><em>Virtual employees. Real software.</em></p>
 <p align="center">
   <a href="https://cairolabs.ai">cairolabs.ai</a> &middot;
   <a href="https://cairoglyphics.ai">writing</a> &middot;
@@ -13,56 +13,29 @@
 
 ---
 
-Cairo Labs is the engineering side of The Cairo Companies — a two-person shop in the Tampa Bay area building AI systems that do real work, on hardware we own.
+Cairo Labs is the engineering side of The Cairo Companies, a two-person shop on the Gulf Coast of Florida building AI systems that do real work, on hardware we own.
 
-Everything runs on NVIDIA hardware sitting three feet from the coffee. Local models handle planning, decomposition and housekeeping; frontier models build and adversarially review; plain deterministic code handles anything a function can
-answer, because most of the questions people reach for a model to answer are questions a function should answer.
-
-## What the pipeline has actually done
-
-Every figure below is counted from the live ledger and the repository, not estimated. Our first DGX Spark, named "Sparky", came online 2025-11-03; the pipeline build began shortly thereafter, and the pipeline filed its first intake in March 2026.
-
-| | |
-|---:|:---|
-| **12,020** | commits |
-| **648,787** | lines of code, across 1,946 files |
-| **892** | test files |
-| **3,010** | markdown documents — specs, build logs, decisions |
-| **1,752** | intakes filed, **1,213** carried through to complete |
-| **7,736** | tasks dispatched |
-| **4,824** | delegations to a building agent |
-| **4,760** | agent sessions |
-| **4,562** | QA reviews, of which **1,222** sent the work back |
-| **834** | bugs filed |
-| **600** | escalations that stopped and asked a human |
-
-That last row is the one we care about most. A pipeline that never escalates isn't autonomous, it's unsupervised.
+Our custom-built pipeline plans, builds and checks software around the clock. People make the calls that matter. The badge above is the real thing: it reads from the factory and links to a live view of what it is doing right now at **[cairolabs.ai/live](https://cairolabs.ai/live/)**.
 
 ## What we build
 
-**Project Lumbergh** — a four-tier pipeline where AI agents plan, decompose, build and adversarially review software, with a human at the top. Named after *Office Space*, which tells you how seriously we take org charts. Parts of the pipeline include Bill (Lumbergh himself), Peter, Milton, and even Stan (Jennifer Aniston's flair-counting boss) in a fitting QA role.
+**[Photo Tagger](https://cairolabs.ai/products/)** &mdash; AI vision that looks at your photographs and writes accurate, searchable keywords straight into Lightroom Classic. It runs on your own graphics card, so your photos never leave your machine.
 
-**The Bobs** — a panel of independent models, frontier and local, that reviews a spec before anything gets built. The disagreements are worth more than the findings.
+**[Frame TV Image Uploader](https://cairolabs.ai/products/)** &mdash; a better way to put fine-art photography on Samsung Frame TVs: browse your photo library, preview the mat, and send one picture or a batch to the wall.
 
-**Photo Tagger** — a local vision model that makes a 200,000-image Lightroom catalog searchable without uploading a single frame.
+**[Skills](https://github.com/Cairo-Labs/skills)** &mdash; the AI skills we use every day to work with AI, open for anyone to use.
 
-**Frame TV Image Uploader** — gets your own photographs onto a Samsung Frame TV's Art Mode without fighting its undocumented opinions about file formats.
+## Read more
 
-## On the sparse repo list (Summer 2026)
-
-Most of this runs privately, and not everything will be shared publicly. But when a project is genuinely useful on its own it gets released here — with a licence, a readable history, and no leftovers from the room it was built in. Our first repo is up; we built a JIT ONNX Runtime for ARM64 with TensorRT for Nvidia's Blackwell GB10 chips for use with utilities like Immich.
-
-**We expect more repositories and tools to be public by the end of September 2026.**
-
-Until then the work is written up in public instead. **[cairoglyphics.ai](https://cairoglyphics.ai)** carries the build logs, the architecture decisions, and the things that went wrong.
+Most of what we build runs privately, but we write it up in public. **[cairoglyphics.ai](https://cairoglyphics.ai)** carries the build logs, the decisions, and the things that went wrong.
 
 ## The Cairo Companies
 
 | | |
 |---|---|
-| **Cairo Labs** | AI engineering — [cairolabs.ai](https://cairolabs.ai) |
-| **Cairo Consulting** | AI for business operations — [cairoconsulting.ai](https://cairoconsulting.ai) |
-| **Cairo Networks** | Campus AI networking — [caironetworks.com](https://caironetworks.com) |
-| **Cairoglyphics** | Everything we write — [cairoglyphics.ai](https://cairoglyphics.ai) |
+| **Cairo Labs** | AI engineering &mdash; [cairolabs.ai](https://cairolabs.ai) |
+| **Cairo Consulting** | AI for business operations &mdash; [cairoconsulting.ai](https://cairoconsulting.ai) |
+| **Cairo Networks** | Campus AI networking &mdash; [caironetworks.com](https://caironetworks.com) |
+| **Cairoglyphics** | Everything we write &mdash; [cairoglyphics.ai](https://cairoglyphics.ai) |
 
 <p align="center"><sub>Gulf Coast, Florida &middot; <a href="mailto:mike@cairolabs.ai">mike@cairolabs.ai</a></sub></p>
